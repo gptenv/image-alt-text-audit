@@ -1,0 +1,53 @@
+{
+  "request": {
+    "images": [
+      {
+        "asset": "hero",
+        "context": "home",
+        "decorative": false,
+        "alt": ""
+      },
+      {
+        "asset": "logo",
+        "context": "footer",
+        "decorative": false,
+        "alt": "Company"
+      },
+      {
+        "asset": "mark",
+        "context": "header",
+        "decorative": false,
+        "alt": "company"
+      },
+      {
+        "asset": "flourish",
+        "context": "home",
+        "decorative": true,
+        "alt": "Flourish"
+      }
+    ]
+  },
+  "result": {
+    "missing": [
+      {
+        "asset": "hero",
+        "context": "home"
+      }
+    ],
+    "decorative_with_text": [
+      {
+        "asset": "flourish",
+        "context": "home"
+      }
+    ],
+    "reused": [
+      {
+        "text": "company",
+        "assets": [
+          "logo",
+          "mark"
+        ]
+      }
+    ]
+  }
+}
